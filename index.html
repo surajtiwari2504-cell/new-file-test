@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinematic Visual Intelligence Engine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>Visual Intelligence <span>Engine</span></h1>
+            <p>Cinematic Scene Interpreter & Multi-Source Content Discovery System</p>
+        </header>
+
+        <main>
+            <section class="input-section glass-panel">
+                <label for="scriptInput">Enter your script below:</label>
+                <textarea id="scriptInput" placeholder="The economic collapse came without warning. People panicked as the stock market crashed. Soon, military tension started rising..."></textarea>
+                <button id="analyzeBtn" class="primary-btn">
+                    <span class="btn-text">Analyze Scene & Discover Media</span>
+                    <span class="loader hidden"></span>
+                </button>
+            </section>
+
+            <section id="resultsSection" class="results-section hidden glass-panel">
+                <div class="results-header">
+                    <h2>Analysis Results</h2>
+                    <button id="downloadZipBtn" class="secondary-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        Download All Visuals (ZIP)
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table id="resultsTable">
+                        <thead>
+                            <tr>
+                                <th>Script Line</th>
+                                <th>Visual Keywords</th>
+                                <th>Stock Videos</th>
+                                <th>Images</th>
+                                <th>YouTube References</th>
+                            </tr>
+                        </thead>
+                        <tbody id="resultsBody">
+                            <!-- Results will be dynamically inserted here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
